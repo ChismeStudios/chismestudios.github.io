@@ -1,11 +1,336 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy | ChismeStudios</title><meta name="description" content="Privacy information for the ChismeStudios website, ChismeBox and ChismeStars."><link rel="stylesheet" href="assets/style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html" aria-label="ChismeStudios home"><img class="studio-wordmark" src="assets/chismestudios-wordmark.webp" alt="ChismeStudios"></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="chismebox.html">ChismeBox</a><a href="chismestars.html">ChismeStars</a><a href="downloads.html">Downloads</a><a href="support.html">Support</a></nav></div></header><main id="main" class="wrap"><section class="hero prose"><h1>Privacy Policy</h1><p class="small">Last updated: December 22, 2026</p><p>This policy describes how ChismeStudios handles information through this website, ChismeBox for Windows and ChismeStars for Windows. Each product has different data practices, described below.</p><nav aria-label="Privacy policy sections"><a href="#website">Website and support</a><a href="#chismebox">ChismeBox</a><a href="#chismestars">ChismeStars</a></nav>
-<h2 id="website">Website and support</h2><p>This website does not use its own analytics scripts, advertising trackers, account registration forms or payment forms. Our hosting provider, GitHub Pages, may process IP addresses, request details and other technical information to operate and protect its services. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p><p>If you contact chismestudios.dev@yahoo.com, we receive your email address and the information you choose to include, such as your app version, issue description, screenshots or logs. We use this information to respond to you, troubleshoot and improve the products. Our email provider is Yahoo; your email provider and ours process messages under their respective policies. Please do not send credentials, private recordings or unnecessary personal information. Support correspondence may be retained as reasonably necessary for support, recordkeeping and legal obligations.</p><p>We do not sell personal information or use support information for targeted advertising. Necessary service providers may process information, and information may be disclosed where required by law. To request access to, correction of, or deletion of data you provided to us, email our support address. Applicable legal rights are not limited by this policy.</p>
-<h2 id="chismebox">ChismeBox</h2><h3>Information processed</h3><p>ChismeBox processes livestream comments, display names, platform user identifiers, timestamps, supported events such as follows, gifts, subscriptions and aggregate viewer counts. It uses this information to display chat, read messages and alerts aloud, apply user-configured moderation rules, show overlays and produce session information. The application is a desktop client; its normal chat and speech processing takes place on your computer. It does not ask for your streaming account password.</p>
-<h3>Platform connections</h3><p><strong>Twitch:</strong> If you connect Twitch, browser-based OAuth requests permission to read supported chat, follower, subscription and Bits information. Access and refresh credentials are retained locally and protected using Windows Data Protection API. You can disconnect, forget the saved Twitch account in the application, and revoke access in your <a href="https://www.twitch.tv/settings/connections">Twitch connections settings</a>. See the <a href="https://www.twitch.tv/p/en/legal/privacy-notice/">Twitch Privacy Notice</a>.</p>
-<p><strong>YouTube:</strong> ChismeBox uses YouTube API Services with read-only OAuth access to identify your live broadcast, retrieve live chat and obtain viewer-count information. The current build uses a desktop OAuth configuration you supply; the selected file path is remembered. Your Google account authorization credentials for the active connection are used locally. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. To revoke authorization, end the connection and remove the application's access in <a href="https://security.google.com/settings/security/permissions">Google account permissions</a>. Clear your chat and event history and remove related local data and any exports you no longer wish to keep. You may also contact us for assistance with deletion.</p>
-<p><strong>TikTok:</strong> The current experimental connection uses the streamer username and a third-party TikTokLive library to discover a public LIVE room and receive available events. It is not an official TikTok LIVE API integration. The library and its supporting services may process room identifiers, request metadata and network information as part of the connection. The current app does not implement an official TikTok account login or request your TikTok password. See the <a href="https://www.tiktok.com/legal/page/us/privacy-policy/en">TikTok Privacy Policy</a>. The connection can be stopped through the application. Kick is not currently connected.</p>
-<h3>Local speech, overlays and storage</h3><p>Kokoro text-to-speech runs locally; required model files may be downloaded from external software distribution services during setup. Livestream text is used to synthesize speech, and temporary generated audio files may be created for playback. Browser-source overlays use a local HTTP server on your device and an access URL; do not share that URL. Your streaming software may broadcast the displayed messages and names to viewers when you choose to capture the overlay.</p><p>The application retains recent chat and event history in memory. Saved preferences include platform configuration, muted or blocked viewer identities, speech settings and overlay settings. Settings and local connection, error and freeze logs are stored in the Windows user profile (currently under LocalAppData/ThalliusMultiChat3). Preferences and exported session reports or diagnostics may remain on your device until deleted. Exports are initiated by you. Initial dependency setup, optional update checks where configured and platform access may make network requests.</p>
-<h3>Your choices and deletion</h3><p>You may disconnect platforms, clear chat and events, disable speech or overlays and manage moderation settings. To remove remaining local data, exit ChismeBox and delete its application-specific data folder and any copies of exports or backups you created. Revoke platform authorization through the appropriate provider settings. Contact support if you need help finding application data or exercising applicable privacy rights. Do not delete unrelated files.</p><p>The current application does not implement a central ChismeStudios chat archive or automated upload of diagnostics. Third-party components and connected streaming platforms have their own policies and may process information independently. We use reasonable measures to protect information we control, but no storage or communication method is completely secure.</p>
-<h3>Children and changes</h3><p>ChismeBox is intended for general creator audiences, not directed to children under 13. We do not knowingly collect support information from children under 13. Please follow platform age requirements; contact us if you believe a child has provided personal information to us. This policy may change when application features or data practices change.</p><h2 id="chismestars">ChismeStars</h2><h3>Who we are</h3><p>ChismeStars is an animated avatar application developed by ChismeStudios (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). This policy explains how the application handles information. It applies to ChismeStars, not to other ChismeStudios products or third-party services.</p><p>Privacy and support contact: chismestudios.dev@yahoo.com</p><h3>Microphone and camera</h3><p>Microphone access is optional. When you enable it, ChismeStars analyzes the live audio level to animate your avatar&#x27;s mouth and display an input-level indicator. The application does not record your audio, transcribe your speech, or play your microphone audio back through its own output.</p><p>Webcam access is optional. When you enable face tracking, the application processes live camera frames and facial landmarks to estimate head movement and animate your avatar. That processing takes place on your computer using MediaPipe. It is not used to recognize your identity, authenticate you, build a face-identification database, or train a model using your camera feed.</p><p>ChismeStars&#x27; application code does not save recordings, camera images, or facial landmark histories, or upload these inputs to ChismeStudios or Google for inference. The temporary audio and tracking data used for animation is processed in memory. The application may enumerate available input device names and identifiers to display and remember your selections even when capture is disabled.</p><p>Microphone and webcam capture are off when a new avatar output session starts. You can turn each off independently at any time. Closing the avatar output or exiting ChismeStars releases the app&#x27;s media inputs. Minimizing the controls, closing them to the system tray, or hiding an avatar is not the same as turning capture off.</p><h3>Information kept on your device</h3><p>The application stores preferences on your computer so it can remember your settings. These can include your selected avatar, favorites, recent selection history, avatar customization, appearance, output size and background, tracking adjustments, microphone sensitivity, and selected microphone and camera identifiers and labels. Electron also maintains local application/session storage and caches. The tracking-model file, when downloaded, is cached locally.</p><p>Settings are stored in your Windows user profile; ordinary preferences are not separately encrypted by ChismeStars. They remain on the device until reset or deleted. ChismeStars does not require you to create a ChismeStudios account or provide payment information to use the app.</p><h3>Internet connections and third-party components</h3><p>An internet connection may be required for initial installation and for missing dependencies. The development-preview setup obtains software from official Node.js and npm sources (and the Electron binary distribution). Those providers may receive ordinary connection information, such as an IP address, requested files, and request metadata.</p><p>The first time webcam tracking needs a missing model, ChismeStars downloads Google&#x27;s MediaPipe Face Landmarker model from storage.googleapis.com and caches it for later use. This download is a request for a model file, not an upload of a camera image. A subsequent download may be necessary if the cache is removed or incomplete.</p><p>Google&#x27;s MediaPipe privacy notice describes on-device inference and the collection of API performance and utilization metrics by MediaPipe Tasks. ChismeStars currently specifies an earlier SDK version, 0.10.14. The application does not implement its own analytics, advertising tracking, cloud inference, or automated crash-report upload. Third-party components and operating-system services may have their own network behavior and privacy practices. Third-party component network behavior may vary with the installed version; consult the linked provider notices for details.</p><p>Google MediaPipe privacy notice: https://developers.google.com/edge/mediapipe/solutions/privacy Google Privacy Policy: https://policies.google.com/privacy</p><h3>Optional bug reports and support email</h3><p>When you use Report a Bug, you can choose to open your default email application or copy a prepared report to your clipboard. The template includes the ChismeStars version, operating-system version, and fields for describing the problem. Nothing is sent automatically. You decide whether to send the email and whether to include screenshots or logs.</p><p>If you contact us, we receive the email address and any name, message, technical information, or attachments you choose to provide. We use that information to respond, investigate issues, and improve the application. Please avoid sending passwords, payment information, private recordings, or information about other people without their permission.</p><p>Our support address uses Yahoo Mail. Your email provider and ours process messages under their own terms and privacy policies. Support correspondence is kept only as long as reasonably necessary to address the issue, maintain necessary support records, or comply with legal obligations.</p><h3>Streaming, third-party services, and disclosures</h3><p>You choose whether to capture the avatar output using external software, such as OBS Studio or TikTok LIVE Studio. ChismeStars does not itself broadcast your stream or connect to your streaming account. The streaming, recording, audio capture, publication, and retention functions of those external services are controlled by you and their own privacy policies.</p><p>We do not sell personal information or use support information for targeted advertising. We may share support information with service providers necessary to respond to you, or disclose information when required by law. Service providers may process information in jurisdictions other than your own. Any separate payment, donation or account services are governed by the applicable notice and provider policies.</p><h3>Your choices, data access, and security</h3><p>You can disable microphone or camera access in ChismeStars or through Windows privacy settings. Use Settings &gt; Stream Output &gt; Reset all settings to reset saved application preferences; appearance settings, the tracking model, and some session data may remain. To remove remaining local data, exit ChismeStars completely and remove its application-specific data and cache folders. Removing a preview folder alone may leave these files behind. Contact support for help identifying the correct folders for your installation. Do not delete unrelated shared runtimes or personal files.</p><p>You can contact us to request access to, correction of, or deletion of personal information you have provided to us, or to exercise other applicable privacy rights. We may need to verify your request and may retain information when legally required. Where applicable, you may also contact your local data protection authority. We use reasonable measures to protect support information from unauthorized access, but no storage or communication method can guarantee absolute security.</p><p>8. CHILDREN&#x27;S PRIVACY ChismeStars is intended for a general creator audience and is not directed to children under 13. We do not knowingly collect support information from children under 13. If you believe a child has supplied personal information to us, please contact the support address so we can investigate and take appropriate action. Users should comply with applicable age requirements and the terms of their streaming platforms.</p><h3>Changes and contact</h3><p>We may revise this policy as ChismeStars changes. The last-updated date identifies the current version. Material changes to information handling will be communicated as required by applicable law.</p><p>For privacy questions, requests, or concerns: ChismeStudios chismestudios.dev@yahoo.com</p><h2>Contact</h2><p>ChismeStudios — <a href="mailto:chismestudios.dev@yahoo.com">chismestudios.dev@yahoo.com</a></p></section></main><footer><div class="wrap"><div><strong>ChismeStudios</strong><p>© 2026 ChismeStudios. All rights reserved.</p></div><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html">Contact</a></div></div></footer></body></html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Privacy Policy | ChismeStudios</title>
+        <meta name="description" content="Privacy information for the ChismeStudios website, ChismeBox and ChismeStars.">
+        <link rel="stylesheet" href="assets/style.css">
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+
+        <!-- Header and navigation -->
+        <header>
+            <div class="wrap">
+                <a class="brand" href="index.html" aria-label="ChismeStudios home"><img class="studio-wordmark" src="assets/chismestudios-wordmark.webp" alt="ChismeStudios"></a>
+                <nav aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="chismebox.html">ChismeBox</a>
+                    <a href="chismestars.html">ChismeStars</a>
+                    <a href="downloads.html">Downloads</a>
+                    <a href="support.html">Support</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Privacy policy -->
+        <main id="main" class="wrap">
+            <section class="hero prose">
+                <h1>Privacy Policy</h1>
+                <p class="small">Last updated: December 22, 2026</p>
+                <p>
+                    This policy describes how ChismeStudios handles information through this website,
+                    ChismeBox for Windows and ChismeStars for Windows. Each product has different data
+                    practices, described below.
+                </p>
+                <nav aria-label="Privacy policy sections">
+                    <a href="#website">Website and support</a>
+                    <a href="#chismebox">ChismeBox</a>
+                    <a href="#chismestars">ChismeStars</a>
+                </nav>
+
+                <h2 id="website">Website and support</h2>
+                <p>
+                    This website does not use its own analytics scripts, advertising trackers, account
+                    registration forms or payment forms. Our hosting provider, GitHub Pages, may process IP
+                    addresses, request details and other technical information to operate and protect its
+                    services. See the <a
+                    href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
+                    Privacy Statement</a>.
+                </p>
+                <p>
+                    If you contact chismestudios.dev@yahoo.com, we receive your email address and the
+                    information you choose to include, such as your app version, issue description,
+                    screenshots or logs. We use this information to respond to you, troubleshoot and improve
+                    the products. Our email provider is Yahoo; your email provider and ours process messages
+                    under their respective policies. Please do not send credentials, private recordings or
+                    unnecessary personal information. Support correspondence may be retained as reasonably
+                    necessary for support, recordkeeping and legal obligations.
+                </p>
+                <p>
+                    We do not sell personal information or use support information for targeted advertising.
+                    Necessary service providers may process information, and information may be disclosed
+                    where required by law. To request access to, correction of, or deletion of data you
+                    provided to us, email our support address. Applicable legal rights are not limited by this
+                    policy.
+                </p>
+
+                <h2 id="chismebox">ChismeBox</h2>
+
+                <h3>Information processed</h3>
+                <p>
+                    ChismeBox processes livestream comments, display names, platform user identifiers,
+                    timestamps, supported events such as follows, gifts, subscriptions and aggregate viewer
+                    counts. It uses this information to display chat, read messages and alerts aloud, apply
+                    user-configured moderation rules, show overlays and produce session information. The
+                    application is a desktop client; its normal chat and speech processing takes place on your
+                    computer. It does not ask for your streaming account password.
+                </p>
+
+                <h3>Platform connections</h3>
+                <p>
+                    <strong>Twitch:</strong> If you connect Twitch, browser-based OAuth requests permission to
+                    read supported chat, follower, subscription and Bits information. Access and refresh
+                    credentials are retained locally and protected using Windows Data Protection API. You can
+                    disconnect, forget the saved Twitch account in the application, and revoke access in your
+                    <a href="https://www.twitch.tv/settings/connections">Twitch connections settings</a>. See
+                    the <a href="https://www.twitch.tv/p/en/legal/privacy-notice/">Twitch Privacy Notice</a>.
+                </p>
+                <p>
+                    <strong>YouTube:</strong> ChismeBox uses YouTube API Services with read-only OAuth access
+                    to identify your live broadcast, retrieve live chat and obtain viewer-count information.
+                    The current build uses a desktop OAuth configuration you supply; the selected file path is
+                    remembered. Your Google account authorization credentials for the active connection are
+                    used locally. See the <a href="https://policies.google.com/privacy">Google Privacy
+                    Policy</a>. To revoke authorization, end the connection and remove the application's
+                    access in <a href="https://security.google.com/settings/security/permissions">Google
+                    account permissions</a>. Clear your chat and event history and remove related local data
+                    and any exports you no longer wish to keep. You may also contact us for assistance with
+                    deletion.
+                </p>
+                <p>
+                    <strong>TikTok:</strong> The current experimental connection uses the streamer username
+                    and a third-party TikTokLive library to discover a public LIVE room and receive available
+                    events. It is not an official TikTok LIVE API integration. The library and its supporting
+                    services may process room identifiers, request metadata and network information as part of
+                    the connection. The current app does not implement an official TikTok account login or
+                    request your TikTok password. See the <a
+                    href="https://www.tiktok.com/legal/page/us/privacy-policy/en">TikTok Privacy Policy</a>.
+                    The connection can be stopped through the application. Kick is not currently connected.
+                </p>
+
+                <h3>Local speech, overlays and storage</h3>
+                <p>
+                    Kokoro text-to-speech runs locally; required model files may be downloaded from external
+                    software distribution services during setup. Livestream text is used to synthesize speech,
+                    and temporary generated audio files may be created for playback. Browser-source overlays
+                    use a local HTTP server on your device and an access URL; do not share that URL. Your
+                    streaming software may broadcast the displayed messages and names to viewers when you
+                    choose to capture the overlay.
+                </p>
+                <p>
+                    The application retains recent chat and event history in memory. Saved preferences include
+                    platform configuration, muted or blocked viewer identities, speech settings and overlay
+                    settings. Settings and local connection, error and freeze logs are stored in the Windows
+                    user profile (currently under LocalAppData/ThalliusMultiChat3). Preferences and exported
+                    session reports or diagnostics may remain on your device until deleted. Exports are
+                    initiated by you. Initial dependency setup, optional update checks where configured and
+                    platform access may make network requests.
+                </p>
+
+                <h3>Your choices and deletion</h3>
+                <p>
+                    You may disconnect platforms, clear chat and events, disable speech or overlays and manage
+                    moderation settings. To remove remaining local data, exit ChismeBox and delete its
+                    application-specific data folder and any copies of exports or backups you created. Revoke
+                    platform authorization through the appropriate provider settings. Contact support if you
+                    need help finding application data or exercising applicable privacy rights. Do not delete
+                    unrelated files.
+                </p>
+                <p>
+                    The current application does not implement a central ChismeStudios chat archive or
+                    automated upload of diagnostics. Third-party components and connected streaming platforms
+                    have their own policies and may process information independently. We use reasonable
+                    measures to protect information we control, but no storage or communication method is
+                    completely secure.
+                </p>
+
+                <h3>Children and changes</h3>
+                <p>
+                    ChismeBox is intended for general creator audiences, not directed to children under 13. We
+                    do not knowingly collect support information from children under 13. Please follow
+                    platform age requirements; contact us if you believe a child has provided personal
+                    information to us. This policy may change when application features or data practices
+                    change.
+                </p>
+
+                <h2 id="chismestars">ChismeStars</h2>
+
+                <h3>Who we are</h3>
+                <p>
+                    ChismeStars is an animated avatar application developed by ChismeStudios (&quot;we,&quot;
+                    &quot;us,&quot; or &quot;our&quot;). This policy explains how the application handles
+                    information. It applies to ChismeStars, not to other ChismeStudios products or third-party
+                    services.
+                </p>
+                <p>Privacy and support contact: chismestudios.dev@yahoo.com</p>
+
+                <h3>Microphone and camera</h3>
+                <p>
+                    Microphone access is optional. When you enable it, ChismeStars analyzes the live audio
+                    level to animate your avatar&#x27;s mouth and display an input-level indicator. The
+                    application does not record your audio, transcribe your speech, or play your microphone
+                    audio back through its own output.
+                </p>
+                <p>
+                    Webcam access is optional. When you enable face tracking, the application processes live
+                    camera frames and facial landmarks to estimate head movement and animate your avatar. That
+                    processing takes place on your computer using MediaPipe. It is not used to recognize your
+                    identity, authenticate you, build a face-identification database, or train a model using
+                    your camera feed.
+                </p>
+                <p>
+                    ChismeStars&#x27; application code does not save recordings, camera images, or facial
+                    landmark histories, or upload these inputs to ChismeStudios or Google for inference. The
+                    temporary audio and tracking data used for animation is processed in memory. The
+                    application may enumerate available input device names and identifiers to display and
+                    remember your selections even when capture is disabled.
+                </p>
+                <p>
+                    Microphone and webcam capture are off when a new avatar output session starts. You can
+                    turn each off independently at any time. Closing the avatar output or exiting ChismeStars
+                    releases the app&#x27;s media inputs. Minimizing the controls, closing them to the system
+                    tray, or hiding an avatar is not the same as turning capture off.
+                </p>
+
+                <h3>Information kept on your device</h3>
+                <p>
+                    The application stores preferences on your computer so it can remember your settings.
+                    These can include your selected avatar, favorites, recent selection history, avatar
+                    customization, appearance, output size and background, tracking adjustments, microphone
+                    sensitivity, and selected microphone and camera identifiers and labels. Electron also
+                    maintains local application/session storage and caches. The tracking-model file, when
+                    downloaded, is cached locally.
+                </p>
+                <p>
+                    Settings are stored in your Windows user profile; ordinary preferences are not separately
+                    encrypted by ChismeStars. They remain on the device until reset or deleted. ChismeStars
+                    does not require you to create a ChismeStudios account or provide payment information to
+                    use the app.
+                </p>
+
+                <h3>Internet connections and third-party components</h3>
+                <p>
+                    An internet connection may be required for initial installation and for missing
+                    dependencies. The development-preview setup obtains software from official Node.js and npm
+                    sources (and the Electron binary distribution). Those providers may receive ordinary
+                    connection information, such as an IP address, requested files, and request metadata.
+                </p>
+                <p>
+                    The first time webcam tracking needs a missing model, ChismeStars downloads Google&#x27;s
+                    MediaPipe Face Landmarker model from storage.googleapis.com and caches it for later use.
+                    This download is a request for a model file, not an upload of a camera image. A subsequent
+                    download may be necessary if the cache is removed or incomplete.
+                </p>
+                <p>
+                    Google&#x27;s MediaPipe privacy notice describes on-device inference and the collection of
+                    API performance and utilization metrics by MediaPipe Tasks. ChismeStars currently
+                    specifies an earlier SDK version, 0.10.14. The application does not implement its own
+                    analytics, advertising tracking, cloud inference, or automated crash-report upload.
+                    Third-party components and operating-system services may have their own network behavior
+                    and privacy practices. Third-party component network behavior may vary with the installed
+                    version; consult the linked provider notices for details.
+                </p>
+                <p>
+                    Google MediaPipe privacy notice:
+                    https://developers.google.com/edge/mediapipe/solutions/privacy Google Privacy Policy:
+                    https://policies.google.com/privacy
+                </p>
+
+                <h3>Optional bug reports and support email</h3>
+                <p>
+                    When you use Report a Bug, you can choose to open your default email application or copy a
+                    prepared report to your clipboard. The template includes the ChismeStars version,
+                    operating-system version, and fields for describing the problem. Nothing is sent
+                    automatically. You decide whether to send the email and whether to include screenshots or
+                    logs.
+                </p>
+                <p>
+                    If you contact us, we receive the email address and any name, message, technical
+                    information, or attachments you choose to provide. We use that information to respond,
+                    investigate issues, and improve the application. Please avoid sending passwords, payment
+                    information, private recordings, or information about other people without their
+                    permission.
+                </p>
+                <p>
+                    Our support address uses Yahoo Mail. Your email provider and ours process messages under
+                    their own terms and privacy policies. Support correspondence is kept only as long as
+                    reasonably necessary to address the issue, maintain necessary support records, or comply
+                    with legal obligations.
+                </p>
+
+                <h3>Streaming, third-party services, and disclosures</h3>
+                <p>
+                    You choose whether to capture the avatar output using external software, such as OBS
+                    Studio or TikTok LIVE Studio. ChismeStars does not itself broadcast your stream or connect
+                    to your streaming account. The streaming, recording, audio capture, publication, and
+                    retention functions of those external services are controlled by you and their own privacy
+                    policies.
+                </p>
+                <p>
+                    We do not sell personal information or use support information for targeted advertising.
+                    We may share support information with service providers necessary to respond to you, or
+                    disclose information when required by law. Service providers may process information in
+                    jurisdictions other than your own. Any separate payment, donation or account services are
+                    governed by the applicable notice and provider policies.
+                </p>
+
+                <h3>Your choices, data access, and security</h3>
+                <p>
+                    You can disable microphone or camera access in ChismeStars or through Windows privacy
+                    settings. Use Settings &gt; Stream Output &gt; Reset all settings to reset saved
+                    application preferences; appearance settings, the tracking model, and some session data
+                    may remain. To remove remaining local data, exit ChismeStars completely and remove its
+                    application-specific data and cache folders. Removing a preview folder alone may leave
+                    these files behind. Contact support for help identifying the correct folders for your
+                    installation. Do not delete unrelated shared runtimes or personal files.
+                </p>
+                <p>
+                    You can contact us to request access to, correction of, or deletion of personal
+                    information you have provided to us, or to exercise other applicable privacy rights. We
+                    may need to verify your request and may retain information when legally required. Where
+                    applicable, you may also contact your local data protection authority. We use reasonable
+                    measures to protect support information from unauthorized access, but no storage or
+                    communication method can guarantee absolute security.
+                </p>
+                <p>
+                    8. CHILDREN&#x27;S PRIVACY ChismeStars is intended for a general creator audience and is
+                    not directed to children under 13. We do not knowingly collect support information from
+                    children under 13. If you believe a child has supplied personal information to us, please
+                    contact the support address so we can investigate and take appropriate action. Users
+                    should comply with applicable age requirements and the terms of their streaming platforms.
+                </p>
+
+                <h3>Changes and contact</h3>
+                <p>
+                    We may revise this policy as ChismeStars changes. The last-updated date identifies the
+                    current version. Material changes to information handling will be communicated as required
+                    by applicable law.
+                </p>
+                <p>For privacy questions, requests, or concerns: ChismeStudios chismestudios.dev@yahoo.com</p>
+
+                <h2>Contact</h2>
+                <p>
+                    ChismeStudios — <a
+                    href="mailto:chismestudios.dev@yahoo.com">chismestudios.dev@yahoo.com</a>
+                </p>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="wrap">
+                <div>
+                    <strong>ChismeStudios</strong>
+                    <p>© 2026 ChismeStudios. All rights reserved.</p>
+                </div>
+                <div>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="support.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
