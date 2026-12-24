@@ -1,4 +1,520 @@
-:root{color-scheme:dark;--bg:#0c101b;--panel:#141a29;--text:#f6f7fc;--muted:#b1bbd1;--accent:#9abfff;--line:#29354b;--purple:#b4a0ff}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(ellipse at 67% 2%,#192d53 0%,transparent 40%),var(--bg);line-height:1.65}a{color:var(--accent)}a:hover{color:white}a:focus-visible{outline:3px solid #b4a0ff;outline-offset:4px}header{border-bottom:1px solid var(--line);background:#0c101be8}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}.brand{font-weight:800;font-size:1.25rem;text-decoration:none;color:white;letter-spacing:-.025em}nav{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--muted);text-decoration:none;font-size:.93rem}nav a[aria-current=page]{color:#fff} .wrap{max-width:1120px;margin:auto;padding-inline:28px}.hero{padding:104px 0 65px}.eyebrow{color:var(--accent);font-weight:650;font-size:.85rem;letter-spacing:.13em;text-transform:uppercase;margin:0 0 10px}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(2.6rem,6vw,4.8rem);max-width:850px;margin:0 0 23px}h2{font-size:clamp(1.6rem,4vw,2.25rem);margin:0 0 18px}h3{font-size:1.55rem;margin:14px 0 10px}p{color:var(--muted)}.lead{font-size:1.25rem;max-width:690px}.button{display:inline-flex;padding:12px 20px;background:#a7cbff;color:#101b30;border-radius:9px;font-weight:700;text-decoration:none;align-items:center}.button:hover{background:#d0e2ff;color:#101b30}.button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.section{padding:46px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#192137,#121827);border-radius:16px;padding:30px;display:flex;flex-direction:column;align-items:flex-start}.card p{flex:1}.appicon{width:76px;height:76px;object-fit:contain;border-radius:17px}.staricon{display:grid;place-items:center;font-size:44px;width:76px;height:76px;border-radius:17px;background:linear-gradient(145deg,#293970,#8a72d4);color:#fff}.status{font-size:.9rem;color:#c4d5ff;border-left:3px solid #86a9ff;padding:1px 0 1px 13px;margin:18px 0}.features{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.features li{padding:16px 18px;border:1px solid var(--line);background:#121827;border-radius:12px}.prose{max-width:780px}.prose h2{margin-top:36px;font-size:1.55rem}.prose ul{color:var(--muted)}.small{font-size:.92rem}.notice{padding:18px 22px;border:1px solid #5c4e38;background:#292219;border-radius:12px;color:#f2d9a8}.notice p{color:#f2d9a8;margin:0}.platforms{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.platforms span{border:1px solid var(--line);padding:5px 12px;border-radius:7px;color:var(--muted);font-size:.9rem}footer{margin-top:55px;border-top:1px solid var(--line);padding:28px 0 36px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer a{margin-right:16px}footer p{margin:8px 0;font-size:.9rem}.skip{position:absolute;left:-9999px}.skip:focus{left:15px;top:10px;z-index:2;background:white;color:#111;padding:10px}@media(max-width:700px){.grid,.features{grid-template-columns:1fr}header .wrap{align-items:flex-start;flex-direction:column;gap:10px}nav{gap:12px}.hero{padding:65px 0 35px}.wrap{padding-inline:20px}.card{padding:22px}}@media(prefers-reduced-motion:no-preference){a,.button{transition:color .15s,background .15s}}
+/* ========================================
+   1. THEME VARIABLES
+   ======================================== */
 
-/* The supplied square brand artwork is framed to show its centered wordmark without altering its pixels. */
-header{background:#081326}header .wrap{padding-block:8px}.brand{display:inline-flex;align-items:center;flex:none}.studio-wordmark{display:block;object-fit:cover;object-position:center;width:188px;height:88px;border-radius:8px}@media(max-width:700px){header .wrap{padding-block:10px;gap:12px}.studio-wordmark{width:168px;height:78px}}
+:root {
+    color-scheme: dark;
+
+    --bg: #0c101b;
+    --panel: #141a29;
+    --text: #f6f7fc;
+    --muted: #b1bbd1;
+    --accent: #9abfff;
+    --line: #29354b;
+    --purple: #b4a0ff;
+}
+
+
+/* ========================================
+   2. GLOBAL STYLES
+   ======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--text);
+    line-height: 1.65;
+
+    background:
+        radial-gradient(
+            ellipse at 67% 2%,
+            #192d53 0%,
+            transparent 40%
+        ),
+        var(--bg);
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: white;
+}
+
+a:focus-visible {
+    outline: 3px solid #b4a0ff;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   3. HEADER AND NAVIGATION
+   ======================================== */
+
+header {
+    border-bottom: 1px solid var(--line);
+    background: #0c101be8;
+}
+
+header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding-block: 18px;
+}
+
+.brand {
+    font-weight: 800;
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: white;
+    letter-spacing: -0.025em;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.93rem;
+}
+
+nav a[aria-current="page"] {
+    color: #fff;
+}
+
+
+/* ========================================
+   4. PAGE LAYOUT
+   ======================================== */
+
+.wrap {
+    max-width: 1120px;
+    margin: auto;
+    padding-inline: 28px;
+}
+
+.hero {
+    padding: 104px 0 65px;
+}
+
+.section {
+    padding: 46px 0;
+}
+
+
+/* ========================================
+   5. TYPOGRAPHY
+   ======================================== */
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 650;
+    font-size: 0.85rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+
+    margin: 0 0 10px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    max-width: 850px;
+    margin: 0 0 23px;
+}
+
+h2 {
+    font-size: clamp(1.6rem, 4vw, 2.25rem);
+    margin: 0 0 18px;
+}
+
+h3 {
+    font-size: 1.55rem;
+    margin: 14px 0 10px;
+}
+
+p {
+    color: var(--muted);
+}
+
+.lead {
+    font-size: 1.25rem;
+    max-width: 690px;
+}
+
+.small {
+    font-size: 0.92rem;
+}
+
+
+/* ========================================
+   6. BUTTONS AND ACTIONS
+   ======================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 12px 20px;
+    background: #a7cbff;
+    color: #101b30;
+
+    border-radius: 9px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #d0e2ff;
+    color: #101b30;
+}
+
+.button.secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--line);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+
+/* ========================================
+   7. APPLICATION GRID AND CARDS
+   ======================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 30px;
+
+    border: 1px solid var(--line);
+    border-radius: 16px;
+
+    background: linear-gradient(
+        145deg,
+        #192137,
+        #121827
+    );
+}
+
+.card p {
+    flex: 1;
+}
+
+
+/* ========================================
+   8. APPLICATION ICONS
+   ======================================== */
+
+.appicon {
+    width: 76px;
+    height: 76px;
+
+    object-fit: contain;
+    border-radius: 17px;
+}
+
+.staricon {
+    display: grid;
+    place-items: center;
+
+    width: 76px;
+    height: 76px;
+
+    font-size: 44px;
+    color: #fff;
+    border-radius: 17px;
+
+    background: linear-gradient(
+        145deg,
+        #293970,
+        #8a72d4
+    );
+}
+
+
+/* ========================================
+   9. STATUS MESSAGES
+   ======================================== */
+
+.status {
+    font-size: 0.9rem;
+    color: #c4d5ff;
+
+    border-left: 3px solid #86a9ff;
+
+    padding: 1px 0 1px 13px;
+    margin: 18px 0;
+}
+
+
+/* ========================================
+   10. FEATURE LISTS
+   ======================================== */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    padding: 16px 18px;
+
+    border: 1px solid var(--line);
+    border-radius: 12px;
+
+    background: #121827;
+}
+
+
+/* ========================================
+   11. LONG-FORM CONTENT
+   ======================================== */
+
+.prose {
+    max-width: 780px;
+}
+
+.prose h2 {
+    margin-top: 36px;
+    font-size: 1.55rem;
+}
+
+.prose ul {
+    color: var(--muted);
+}
+
+
+/* ========================================
+   12. NOTICES AND WARNINGS
+   ======================================== */
+
+.notice {
+    padding: 18px 22px;
+
+    border: 1px solid #5c4e38;
+    border-radius: 12px;
+
+    background: #292219;
+    color: #f2d9a8;
+}
+
+.notice p {
+    color: #f2d9a8;
+    margin: 0;
+}
+
+
+/* ========================================
+   13. PLATFORM INDICATORS
+   ======================================== */
+
+.platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.platforms span {
+    padding: 5px 12px;
+
+    border: 1px solid var(--line);
+    border-radius: 7px;
+
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   14. FOOTER
+   ======================================== */
+
+footer {
+    margin-top: 55px;
+    padding: 28px 0 36px;
+
+    border-top: 1px solid var(--line);
+}
+
+footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer a {
+    margin-right: 16px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   15. ACCESSIBILITY
+   ======================================== */
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 15px;
+    top: 10px;
+    z-index: 2;
+
+    background: white;
+    color: #111;
+
+    padding: 10px;
+}
+
+
+/* ========================================
+   16. RESPONSIVE MOBILE LAYOUT
+   ======================================== */
+
+@media (max-width: 700px) {
+
+    .grid,
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    header .wrap {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 0 35px;
+    }
+
+    .wrap {
+        padding-inline: 20px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+}
+
+
+/* ========================================
+   17. TRANSITIONS
+   ======================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    a,
+    .button {
+        transition:
+            color 0.15s,
+            background 0.15s;
+    }
+
+}
+
+
+/* ========================================
+   18. CHISMESTUDIOS WORDMARK
+   ======================================== */
+
+/*
+   The supplied square brand artwork is framed
+   to show its centered wordmark without
+   altering its pixels.
+*/
+
+header {
+    background: #081326;
+}
+
+header .wrap {
+    padding-block: 8px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+}
+
+.studio-wordmark {
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    width: 188px;
+    height: 88px;
+
+    border-radius: 8px;
+}
+
+
+/* Mobile Wordmark Adjustments */
+
+@media (max-width: 700px) {
+
+    header .wrap {
+        padding-block: 10px;
+        gap: 12px;
+    }
+
+    .studio-wordmark {
+        width: 168px;
+        height: 78px;
+    }
+
+}
