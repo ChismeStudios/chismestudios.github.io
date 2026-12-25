@@ -525,3 +525,42 @@ header .wrap {
 .video-card iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:8px; }
 .video-card:first-child { grid-column:1/-1; max-width:800px; width:100%; justify-self:center; box-sizing:border-box; }
 @media(max-width:700px){ .video-grid { grid-template-columns:1fr; } }
+
+/* Homepage application layout */
+.home-apps { display:grid; gap:18px; }
+.home-apps .card { min-width:0; box-sizing:border-box; }
+.home-apps .card p { flex:none; }
+.home-feature { display:grid; grid-template-columns:minmax(0, 0.85fr) minmax(0, 1.15fr); align-items:center; gap:28px; }
+.home-feature-copy { min-width:0; }
+.home-feature .app-screenshot { display:block; width:100%; max-width:100%; min-width:0; height:auto; margin:0; object-fit:contain; }
+.home-production { gap:6px; }
+.home-production h3, .home-production p { margin:0; }
+@media(max-width:700px) { .home-feature { grid-template-columns:minmax(0,1fr); gap:18px; } }
+
+/* Tutorial gallery and accessible large player */
+.tutorial-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:24px 0; }
+.tutorial-tile { min-width:0; padding:14px; border:1px solid #26334a; border-radius:14px; background:#171e2e; }
+.tutorial-preview { position:relative; display:block; width:100%; aspect-ratio:16/9; overflow:hidden; border-radius:8px; background:#081326; }
+.tutorial-preview img { display:block; width:100%; height:100%; object-fit:cover; }
+.tutorial-play { position:absolute; inset:50% auto auto 50%; transform:translate(-50%,-50%); background:#0c1526e8; color:white; border-radius:50%; width:54px; height:54px; display:grid; place-items:center; font-size:22px; }
+.tutorial-preview:hover .tutorial-play { background:#365c99; }
+.tutorial-tile h3 { margin:12px 0 4px; font-size:1.05rem; }
+.tutorial-tile p { margin:0; font-size:.9rem; }
+#tutorial-dialog { box-sizing:border-box; width:min(1100px,94vw); max-width:94vw; max-height:94vh; overflow:auto; padding:16px; background:#151e30; color:#f1f5ff; border:1px solid #35425b; border-radius:14px; }
+#tutorial-dialog::backdrop { background:#030712dd; }
+.tutorial-dialog-header { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+.tutorial-dialog-header h2 { margin:0; font-size:1.2rem; }
+#tutorial-close { cursor:pointer; border:1px solid #46556e; border-radius:8px; background:#25334a; color:white; padding:8px 12px; }
+.tutorial-screen { width:100%; aspect-ratio:16/9; background:#000; max-height:70vh; }
+.tutorial-screen iframe,.tutorial-screen > div { width:100%; height:100%; border:0; display:block; }
+.tutorial-help { margin:8px 0; font-size:.85rem; }
+@media(max-width:700px) { .tutorial-gallery { grid-template-columns:minmax(0,1fr); } }
+
+/* Featured introduction and download choices */
+.intro-feature { max-width:900px; margin:24px auto 16px; text-align:left; }
+.intro-feature h2 { margin:0 0 12px; }
+.intro-downloads { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; max-width:900px; margin:0 auto 16px; }
+.intro-downloads .intro-download { box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; text-align:center; white-space:normal; min-width:0; padding:14px; }
+.intro-download span { font-size:.85rem; font-weight:400; }
+.store-pending { cursor:default; }
+@media(max-width:600px){ .intro-downloads { grid-template-columns:1fr; } }
